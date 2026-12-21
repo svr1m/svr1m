@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="165" viewBox="0 0 360 165">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#bc8cff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    * { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }
+    .title { font-size: 20px; font-weight: 700; }
+    .sub   { fill: #6e7681; font-size: 11px; }
+    .label { fill: #8b949e; font-size: 13px; }
+    .value { fill: #e6edf3; font-size: 13px; font-weight: 600; }
+    .fade  { opacity: 0; animation: fade .5s ease forwards; }
+    @keyframes fade { to { opacity: 1; } }
+  </style>
+
+  <!-- Card -->
+  <rect x="0.5" y="0.5" rx="10" width="359" height="164" fill="url(#bg)" stroke="#30363d"/>
+
+  <!-- Header -->
+  <text x="25" y="36" class="title" fill="url(#accent)">GitHub Stats</text>
+  <text x="25" y="52" class="sub">Activity overview · 2026</text>
+  <rect x="25" y="62" width="310" height="1" fill="#21262d"/>
+
+  <!-- Column 1 -->
+  <g transform="translate(25,78)">
+    <g class="fade" style="animation-delay:.1s">
+      <path fill="#e3b341" fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/>
+      <text x="22" y="12" class="label">Total Stars</text>
+      <text x="145" y="12" class="value" text-anchor="end">2</text>
+    </g>
+    <g class="fade" style="animation-delay:.2s" transform="translate(0,26)">
+      <path fill="#bc8cff" fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8z"/>
+      <text x="22" y="12" class="label">Contributed to</text>
+      <text x="145" y="12" class="value" text-anchor="end">17</text>
+    </g>
+    <g class="fade" style="animation-delay:.3s" transform="translate(0,52)">
+      <path fill="#58a6ff" d="M1.75 1A1.75 1.75 0 000 2.75v10.5C0 14.216.784 15 1.75 15h12.5A1.75 1.75 0 0016 13.25v-8.5A1.75 1.75 0 0014.25 3H7.5a.25.25 0 01-.2-.1l-.9-1.2C6.070 1.26 5.55 1 5 1H1.75z"/>
+      <text x="22" y="12" class="label">Repos</text>
+      <text x="145" y="12" class="value" text-anchor="end">49</text>
+    </g>
+  </g>
+
+  <!-- Column 2 -->
+  <g transform="translate(190,78)">
+    <g class="fade" style="animation-delay:.4s">
+      <path fill="#3fb950" fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
+      <text x="22" y="12" class="label">Pull Requests</text>
+      <text x="145" y="12" class="value" text-anchor="end">67</text>
+    </g>
+    <g class="fade" style="animation-delay:.5s" transform="translate(0,26)">
+      <path fill="#f85149" fill-rule="evenodd" d="M8 1.5a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM0 8a8 8 0 1116 0A8 8 0 010 8zm9 3a1 1 0 11-2 0 1 1 0 012 0zm-.25-6.25a.75.75 0 00-1.5 0v3.5a.75.75 0 001.5 0v-3.5z"/>
+      <text x="22" y="12" class="label">Issues</text>
+      <text x="145" y="12" class="value" text-anchor="end">7</text>
+    </g>
+    <g class="fade" style="animation-delay:.6s" transform="translate(0,52)">
+      <path fill="#f0883e" fill-rule="evenodd" d="M10.5 5a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm.061 3.073a4 4 0 10-5.123 0 6.004 6.004 0 00-3.431 5.142.75.75 0 001.498.07 4.5 4.5 0 018.99 0 .75.75 0 101.498-.07 6.005 6.005 0 00-3.432-5.142z"/>
+      <text x="22" y="12" class="label">Followers</text>
+      <text x="145" y="12" class="value" text-anchor="end">4</text>
+    </g>
+  </g>
+</svg>
