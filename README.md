@@ -80,7 +80,7 @@ Portfolio: https://sarimzia.vercel.app/
 
 <div align="center">
 
-<img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+<img height="180" src="./svg.svg" alt="GitHub stats" />
 <img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=svr1m&theme=tokyonight&hide_border=true" alt="GitHub streak" />
